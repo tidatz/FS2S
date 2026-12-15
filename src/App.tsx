@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import type { FormEvent } from 'react'
-import { Activity, ArrowRight, Award, BookOpen, Bot, CheckCircle2, ChevronRight, CircleHelp, Clock3, Compass, FileCheck2, GraduationCap, LayoutDashboard, LogOut, Menu, MessageSquareText, Play, Plus, Rocket, ShieldCheck, Sparkles, Target, Users, X, Zap } from 'lucide-react'
+import { Activity, ArrowRight, Award, BookOpen, Bot, CheckCircle2, ChevronRight, CircleHelp, Clock3, Compass, FileCheck2, GraduationCap, LayoutDashboard, LogOut, Menu, MessageSquareText, Rocket, ShieldCheck, Sparkles, Target, Users, X, Zap } from 'lucide-react'
 import { isSupabaseConfigured, supabase } from './lib/supabase'
 
 type Profile = { full_name: string | null; role: string }
